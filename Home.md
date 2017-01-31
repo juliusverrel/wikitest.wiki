@@ -4,7 +4,7 @@ This is the overview page of all parts of the project:
 
 * [[Background]]
 * [[Experiment]]
-    * [[Setup|Experimental_Setup]]
+    * [[Setup|Experimental Setup]]
     * [[Notes|ExpNotes]]
 * [[Data organization|DataOrg]]
 * [[Analysis]]
